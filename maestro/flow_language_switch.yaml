@@ -1,0 +1,38 @@
+appId: com.zanef.zambia_horse_companion
+name: Language Switching Test
+---
+
+# Test: Verify language switching works
+
+- launchApp
+
+# Verify initial English UI
+- assertVisible: "Zambia Horse Companion"
+- assertVisible: "Tests"
+
+# Open language selector (tap on language button in header)
+- tapOn:
+    id: ".*EN.*|.*arrow_drop_down.*"
+
+# Verify language options appear
+- assertVisible: "English"
+- assertVisible: "Francais"
+- assertVisible: "Deutsch"
+
+# Switch to French
+- tapOn: "Francais"
+
+# Verify UI changed to French
+- assertVisible: "Tests"
+- assertVisible: "Menu Principal"
+
+# Open language selector again
+- tapOn:
+    id: ".*FR.*|.*arrow_drop_down.*"
+
+# Switch back to English
+- tapOn: "English"
+
+# Verify UI is back to English
+- assertVisible: "Main Menu"
+- assertVisible: "Tests"

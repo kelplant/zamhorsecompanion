@@ -1,0 +1,74 @@
+appId: com.zanef.zambia_horse_companion
+name: Complete User Journey
+---
+
+# Test: Complete user journey from launch to viewing a test
+
+- launchApp
+
+# Step 1: Verify app launches correctly
+- assertVisible: "Zambia Horse Companion"
+- assertVisible: "Official ZANEF App"
+- takeScreenshot: screenshots/01_home_screen
+
+# Step 2: Navigate to tests
+- tapOn: "Tests"
+- assertVisible: "Dressage"
+- assertVisible: "Eventing"
+- takeScreenshot: screenshots/02_test_categories
+
+# Step 3: Select Dressage
+- tapOn: "Dressage"
+- assertVisible: "Training Level"
+- takeScreenshot: screenshots/03_dressage_list
+
+# Step 4: Select a test
+- tapOn: "USDF Training Level Test 1"
+- assertVisible: "Movement 1"
+- takeScreenshot: screenshots/04_test_viewer
+
+# Step 5: Test playback controls
+- tapOn:
+    id: ".*play.*"
+- extendedWaitUntil:
+    visible: "Movement"
+    timeout: 2000
+- takeScreenshot: screenshots/05_playing
+
+# Step 6: Navigate through movements
+- tapOn:
+    id: ".*skip_next.*"
+- assertVisible: "Movement 2"
+- takeScreenshot: screenshots/06_movement_2
+
+# Step 7: Change speed
+- tapOn: "1x"
+- assertVisible: "1.5x"
+- takeScreenshot: screenshots/07_speed_changed
+
+# Step 8: Go back to test list
+- tapOn:
+    id: ".*arrow_back.*"
+- assertVisible: "Training Level"
+
+# Step 9: Navigate to eventing
+- tapOn:
+    id: ".*arrow_back.*"
+- tapOn: "Eventing"
+- assertVisible: "BE80"
+- takeScreenshot: screenshots/08_eventing_list
+
+# Step 10: Select an eventing test
+- tapOn: "BE 80 Dressage Test"
+- assertVisible: "Movement 1"
+- takeScreenshot: screenshots/09_eventing_test
+
+# Test complete
+- tapOn:
+    id: ".*arrow_back.*"
+- tapOn:
+    id: ".*arrow_back.*"
+- tapOn:
+    id: ".*arrow_back.*"
+- assertVisible: "Zambia Horse Companion"
+- takeScreenshot: screenshots/10_back_home

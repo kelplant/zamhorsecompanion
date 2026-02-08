@@ -1,0 +1,386 @@
+{
+  "id": "usdf_second_2",
+  "name": "USDF Second Level Test 2",
+  "level": "Second Level",
+  "organization": "USDF",
+  "year": 2023,
+  "arenaSize": {
+    "width": 20,
+    "length": 60
+  },
+  "maxPoints": 340,
+  "movements": [
+    {
+      "number": 1,
+      "letters": "A",
+      "directive": "Enter collected trot",
+      "remarks": "Straightness on centerline",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 1.0, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "collectedTrot"}
+      ]
+    },
+    {
+      "number": 2,
+      "letters": "X",
+      "directive": "Halt, salute. Proceed collected trot",
+      "remarks": "Immobility, balance in transitions",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.5, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "halt", "gait": "halt"},
+        {"x": 0.5, "y": 0.0, "type": "line", "gait": "collectedTrot"}
+      ]
+    },
+    {
+      "number": 3,
+      "letters": "C",
+      "directive": "Track right",
+      "remarks": "Bend, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.0, "type": "move"},
+        {"x": 1.0, "y": 0.1, "type": "curve", "gait": "collectedTrot"}
+      ]
+    },
+    {
+      "number": 4,
+      "letters": "M-R",
+      "directive": "Shoulder-in right",
+      "remarks": "Angle, bend, collection, balance",
+      "coefficient": 2,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.1, "type": "move"},
+        {"x": 1.0, "y": 0.3, "type": "line", "gait": "collectedTrot"}
+      ]
+    },
+    {
+      "number": 5,
+      "letters": "R",
+      "directive": "Circle right 10m",
+      "remarks": "Shape, size, bend, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.3, "type": "move"},
+        {"x": 0.75, "y": 0.3, "type": "curve", "gait": "collectedTrot"},
+        {"x": 0.75, "y": 0.45, "type": "curve", "gait": "collectedTrot"},
+        {"x": 1.0, "y": 0.45, "type": "curve", "gait": "collectedTrot"},
+        {"x": 1.0, "y": 0.3, "type": "curve", "gait": "collectedTrot"}
+      ]
+    },
+    {
+      "number": 6,
+      "letters": "R-B",
+      "directive": "Travers right",
+      "remarks": "Angle, bend, collection, balance",
+      "coefficient": 2,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.3, "type": "move"},
+        {"x": 1.0, "y": 0.5, "type": "line", "gait": "collectedTrot"}
+      ]
+    },
+    {
+      "number": 7,
+      "letters": "B-P-F",
+      "directive": "Medium trot",
+      "remarks": "Lengthening of frame and stride, balance, straightness",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.5, "type": "move"},
+        {"x": 1.0, "y": 0.7, "type": "line", "gait": "mediumTrot"},
+        {"x": 1.0, "y": 0.9, "type": "line", "gait": "mediumTrot"}
+      ]
+    },
+    {
+      "number": 8,
+      "letters": "F-A-K",
+      "directive": "Collected trot",
+      "remarks": "Balance in transition, collection",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.9, "type": "move"},
+        {"x": 0.5, "y": 1.0, "type": "curve", "gait": "collectedTrot"},
+        {"x": 0.0, "y": 0.9, "type": "curve", "gait": "collectedTrot"}
+      ]
+    },
+    {
+      "number": 9,
+      "letters": "K-V",
+      "directive": "Shoulder-in left",
+      "remarks": "Angle, bend, collection, balance",
+      "coefficient": 2,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.9, "type": "move"},
+        {"x": 0.0, "y": 0.7, "type": "line", "gait": "collectedTrot"}
+      ]
+    },
+    {
+      "number": 10,
+      "letters": "V",
+      "directive": "Circle left 10m",
+      "remarks": "Shape, size, bend, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.7, "type": "move"},
+        {"x": 0.25, "y": 0.7, "type": "curve", "gait": "collectedTrot"},
+        {"x": 0.25, "y": 0.55, "type": "curve", "gait": "collectedTrot"},
+        {"x": 0.0, "y": 0.55, "type": "curve", "gait": "collectedTrot"},
+        {"x": 0.0, "y": 0.7, "type": "curve", "gait": "collectedTrot"}
+      ]
+    },
+    {
+      "number": 11,
+      "letters": "V-E",
+      "directive": "Travers left",
+      "remarks": "Angle, bend, collection, balance",
+      "coefficient": 2,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.7, "type": "move"},
+        {"x": 0.0, "y": 0.5, "type": "line", "gait": "collectedTrot"}
+      ]
+    },
+    {
+      "number": 12,
+      "letters": "E-S-H",
+      "directive": "Medium trot",
+      "remarks": "Lengthening of frame and stride, balance, straightness",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.5, "type": "move"},
+        {"x": 0.0, "y": 0.3, "type": "line", "gait": "mediumTrot"},
+        {"x": 0.0, "y": 0.1, "type": "line", "gait": "mediumTrot"}
+      ]
+    },
+    {
+      "number": 13,
+      "letters": "H-C-M",
+      "directive": "Collected trot",
+      "remarks": "Balance in transition, collection",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.1, "type": "move"},
+        {"x": 0.5, "y": 0.0, "type": "curve", "gait": "collectedTrot"},
+        {"x": 1.0, "y": 0.1, "type": "curve", "gait": "collectedTrot"}
+      ]
+    },
+    {
+      "number": 14,
+      "letters": "M",
+      "directive": "Collected canter right lead",
+      "remarks": "Balance, promptness of transition",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.1, "type": "move"},
+        {"x": 1.0, "y": 0.3, "type": "line", "gait": "collectedCanter"}
+      ]
+    },
+    {
+      "number": 15,
+      "letters": "R",
+      "directive": "Circle right 15m",
+      "remarks": "Shape, size, bend, balance, collection",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.3, "type": "move"},
+        {"x": 0.875, "y": 0.15, "type": "curve", "gait": "collectedCanter"},
+        {"x": 0.625, "y": 0.15, "type": "curve", "gait": "collectedCanter"},
+        {"x": 0.625, "y": 0.45, "type": "curve", "gait": "collectedCanter"},
+        {"x": 1.0, "y": 0.3, "type": "curve", "gait": "collectedCanter"}
+      ]
+    },
+    {
+      "number": 16,
+      "letters": "R-B-P-F",
+      "directive": "Medium canter",
+      "remarks": "Lengthening of frame and stride, balance, straightness",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.3, "type": "move"},
+        {"x": 1.0, "y": 0.5, "type": "line", "gait": "mediumCanter"},
+        {"x": 1.0, "y": 0.7, "type": "line", "gait": "mediumCanter"},
+        {"x": 1.0, "y": 0.9, "type": "line", "gait": "mediumCanter"}
+      ]
+    },
+    {
+      "number": 17,
+      "letters": "F-A",
+      "directive": "Collected canter",
+      "remarks": "Balance in transition, collection",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.9, "type": "move"},
+        {"x": 0.5, "y": 1.0, "type": "curve", "gait": "collectedCanter"}
+      ]
+    },
+    {
+      "number": 18,
+      "letters": "A",
+      "directive": "Simple change of lead",
+      "remarks": "Balance, clear walk steps, quality of transitions",
+      "coefficient": 2,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 1.0, "type": "move"},
+        {"x": 0.0, "y": 0.9, "type": "curve", "gait": "collectedCanter"}
+      ]
+    },
+    {
+      "number": 19,
+      "letters": "K-V",
+      "directive": "Collected canter left lead",
+      "remarks": "Collection, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.9, "type": "move"},
+        {"x": 0.0, "y": 0.7, "type": "line", "gait": "collectedCanter"}
+      ]
+    },
+    {
+      "number": 20,
+      "letters": "V",
+      "directive": "Circle left 15m",
+      "remarks": "Shape, size, bend, balance, collection",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.7, "type": "move"},
+        {"x": 0.125, "y": 0.85, "type": "curve", "gait": "collectedCanter"},
+        {"x": 0.375, "y": 0.85, "type": "curve", "gait": "collectedCanter"},
+        {"x": 0.375, "y": 0.55, "type": "curve", "gait": "collectedCanter"},
+        {"x": 0.0, "y": 0.7, "type": "curve", "gait": "collectedCanter"}
+      ]
+    },
+    {
+      "number": 21,
+      "letters": "V-E-S-H",
+      "directive": "Medium canter",
+      "remarks": "Lengthening of frame and stride, balance, straightness",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.7, "type": "move"},
+        {"x": 0.0, "y": 0.5, "type": "line", "gait": "mediumCanter"},
+        {"x": 0.0, "y": 0.3, "type": "line", "gait": "mediumCanter"},
+        {"x": 0.0, "y": 0.1, "type": "line", "gait": "mediumCanter"}
+      ]
+    },
+    {
+      "number": 22,
+      "letters": "H-C",
+      "directive": "Collected canter",
+      "remarks": "Balance in transition, collection",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.1, "type": "move"},
+        {"x": 0.5, "y": 0.0, "type": "curve", "gait": "collectedCanter"}
+      ]
+    },
+    {
+      "number": 23,
+      "letters": "C",
+      "directive": "Simple change of lead",
+      "remarks": "Balance, clear walk steps, quality of transitions",
+      "coefficient": 2,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.0, "type": "move"},
+        {"x": 1.0, "y": 0.1, "type": "curve", "gait": "collectedCanter"}
+      ]
+    },
+    {
+      "number": 24,
+      "letters": "M-X-K",
+      "directive": "Medium trot",
+      "remarks": "Lengthening of frame and stride, balance, straightness",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.1, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "mediumTrot"},
+        {"x": 0.0, "y": 0.9, "type": "line", "gait": "mediumTrot"}
+      ]
+    },
+    {
+      "number": 25,
+      "letters": "K-A",
+      "directive": "Collected trot",
+      "remarks": "Balance in transition, collection",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.9, "type": "move"},
+        {"x": 0.5, "y": 1.0, "type": "curve", "gait": "collectedTrot"}
+      ]
+    },
+    {
+      "number": 26,
+      "letters": "A",
+      "directive": "Down centerline",
+      "remarks": "Straightness, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 1.0, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "collectedTrot"}
+      ]
+    },
+    {
+      "number": 27,
+      "letters": "X",
+      "directive": "Halt, salute",
+      "remarks": "Balance, immobility",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.5, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "halt", "gait": "halt"}
+      ]
+    }
+  ],
+  "collectiveMarks": [
+    {
+      "name": "Gaits",
+      "description": "Freedom and regularity; elasticity of the steps; balance and engagement of the hindquarters",
+      "coefficient": 2,
+      "maxPoints": 10
+    },
+    {
+      "name": "Impulsion",
+      "description": "Desire to move forward with suppleness of the back and steady tempo",
+      "coefficient": 2,
+      "maxPoints": 10
+    },
+    {
+      "name": "Submission",
+      "description": "Attention and confidence; harmony, lightness and ease of movements; acceptance of the bit, lightness of the forehand",
+      "coefficient": 2,
+      "maxPoints": 10
+    },
+    {
+      "name": "Rider's Position and Seat",
+      "description": "Correct use of the aids",
+      "coefficient": 2,
+      "maxPoints": 10
+    }
+  ]
+}

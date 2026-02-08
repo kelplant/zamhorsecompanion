@@ -1,0 +1,45 @@
+appId: com.zanef.zambia_horse_companion
+name: Navigation Flow Test
+---
+
+# Test: Main navigation flow through the app
+
+- launchApp
+
+# Verify home screen loads
+- assertVisible: "Zambia Horse Companion"
+- assertVisible: "Tests"
+
+# Navigate to Tests
+- tapOn: "Tests"
+
+# Verify test category screen
+- assertVisible: "Dressage"
+- assertVisible: "Eventing"
+
+# Navigate to Dressage tests
+- tapOn: "Dressage"
+
+# Verify dressage test list loads
+- assertVisible: "Training Level"
+
+# Navigate back
+- tapOn:
+    id: ".*arrow_back.*"
+
+- assertVisible: "Dressage"
+- assertVisible: "Eventing"
+
+# Navigate to Eventing tests
+- tapOn: "Eventing"
+
+# Verify eventing test list loads
+- assertVisible: "BE80"
+
+# Navigate back to home
+- tapOn:
+    id: ".*arrow_back.*"
+- tapOn:
+    id: ".*arrow_back.*"
+
+- assertVisible: "Zambia Horse Companion"

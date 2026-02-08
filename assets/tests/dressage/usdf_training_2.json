@@ -1,0 +1,210 @@
+{
+  "id": "usdf_training_2",
+  "name": "USDF Training Level Test 2",
+  "level": "Training",
+  "organization": "USDF",
+  "year": 2023,
+  "arenaSize": {
+    "width": 20,
+    "length": 40
+  },
+  "maxPoints": 180,
+  "movements": [
+    {
+      "number": 1,
+      "letters": "A",
+      "directive": "Enter working trot",
+      "remarks": "Straightness, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 1.0, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 2,
+      "letters": "X",
+      "directive": "Halt, salute. Proceed working trot",
+      "remarks": "Immobility, straightness, balance in transitions",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.5, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "halt", "gait": "halt"},
+        {"x": 0.5, "y": 0.0, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 3,
+      "letters": "C",
+      "directive": "Track left",
+      "remarks": "Bend, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.0, "type": "move"},
+        {"x": 0.0, "y": 0.15, "type": "curve", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 4,
+      "letters": "E",
+      "directive": "Circle left 20m",
+      "remarks": "Shape, size of circle, bend, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.5, "type": "move"},
+        {"x": 0.25, "y": 0.25, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.5, "y": 0.5, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.25, "y": 0.75, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.0, "y": 0.5, "type": "curve", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 5,
+      "letters": "K-X-M",
+      "directive": "Change rein",
+      "remarks": "Straightness on diagonal, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.85, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "workingTrot"},
+        {"x": 1.0, "y": 0.15, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 6,
+      "letters": "C",
+      "directive": "Circle right 20m",
+      "remarks": "Shape, size of circle, bend, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.0, "type": "move"},
+        {"x": 0.75, "y": 0.25, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.5, "y": 0.5, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.25, "y": 0.25, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.5, "y": 0.0, "type": "curve", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 7,
+      "letters": "H-X-F",
+      "directive": "Change rein, free walk",
+      "remarks": "Stretch, relaxation, ground cover, straightness",
+      "coefficient": 2,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.15, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "freeWalk"},
+        {"x": 1.0, "y": 0.85, "type": "line", "gait": "freeWalk"}
+      ]
+    },
+    {
+      "number": 8,
+      "letters": "F",
+      "directive": "Medium walk",
+      "remarks": "Regularity, relaxation, balance in transition",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.85, "type": "move"},
+        {"x": 0.5, "y": 1.0, "type": "line", "gait": "mediumWalk"}
+      ]
+    },
+    {
+      "number": 9,
+      "letters": "A",
+      "directive": "Working trot",
+      "remarks": "Balance in transition",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 1.0, "type": "move"},
+        {"x": 0.0, "y": 0.85, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.0, "y": 0.5, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 10,
+      "letters": "E",
+      "directive": "Circle left 20m, allowing the horse to stretch forward and downward while maintaining balance and quality of trot",
+      "remarks": "Forward and downward stretch, balance, tempo, shape of circle",
+      "coefficient": 2,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.5, "type": "move"},
+        {"x": 0.25, "y": 0.25, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.5, "y": 0.5, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.25, "y": 0.75, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.0, "y": 0.5, "type": "curve", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 11,
+      "letters": "Before E",
+      "directive": "Working trot",
+      "remarks": "Balance in transition, maintaining tempo",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.5, "type": "move"},
+        {"x": 0.0, "y": 0.85, "type": "line", "gait": "workingTrot"},
+        {"x": 0.5, "y": 1.0, "type": "curve", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 12,
+      "letters": "A",
+      "directive": "Down centerline",
+      "remarks": "Straightness, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 1.0, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 13,
+      "letters": "X",
+      "directive": "Halt, salute",
+      "remarks": "Immobility, straightness, balance in transition",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.5, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "halt", "gait": "halt"}
+      ]
+    }
+  ],
+  "collectiveMarks": [
+    {
+      "name": "Gaits",
+      "description": "Freedom and regularity",
+      "coefficient": 2,
+      "maxPoints": 10
+    },
+    {
+      "name": "Impulsion",
+      "description": "Desire to move forward with suppleness of the back",
+      "coefficient": 2,
+      "maxPoints": 10
+    },
+    {
+      "name": "Submission",
+      "description": "Attention and confidence; harmony, lightness and ease of the movements",
+      "coefficient": 2,
+      "maxPoints": 10
+    },
+    {
+      "name": "Rider's position and seat",
+      "description": "Correct use of the aids",
+      "coefficient": 2,
+      "maxPoints": 10
+    }
+  ]
+}

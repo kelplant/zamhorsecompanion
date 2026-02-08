@@ -1,0 +1,56 @@
+appId: com.zanef.zambia_horse_companion
+name: Playback Controls Test
+---
+
+# Test: Verify playback controls work correctly
+
+- launchApp
+
+# Navigate to a test
+- tapOn: "Tests"
+- tapOn: "Dressage"
+- tapOn: "USDF Training Level Test 1"
+
+# Wait for test to load
+- assertVisible: "Movement 1"
+
+# Test play button
+- tapOn:
+    id: ".*play.*"
+
+# Wait a moment for animation
+- extendedWaitUntil:
+    visible: "Movement"
+    timeout: 3000
+
+# Test pause (same button)
+- tapOn:
+    id: ".*pause.*|.*play.*"
+
+# Test next movement button
+- tapOn:
+    id: ".*skip_next.*"
+
+# Verify movement changed
+- assertVisible: "Movement 2"
+
+# Test previous movement button
+- tapOn:
+    id: ".*skip_previous.*"
+
+# Verify back to movement 1
+- assertVisible: "Movement 1"
+
+# Test speed control
+- tapOn: "1x"
+
+# Should show different speed
+- assertVisible: "1.5x"
+
+# Test step forward
+- tapOn:
+    id: ".*chevron_right.*"
+
+# Test step backward
+- tapOn:
+    id: ".*chevron_left.*"

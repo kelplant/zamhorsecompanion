@@ -1,0 +1,41 @@
+appId: com.zanef.zambia_horse_companion
+name: Dressage Tests Loading
+---
+
+# Test: Verify dressage tests load and display correctly
+
+- launchApp
+
+# Navigate to dressage tests
+- tapOn: "Tests"
+- tapOn: "Dressage"
+
+# Verify all training level tests are visible
+- assertVisible: "Training Level"
+- scrollUntilVisible:
+    element: "USDF Training Level Test 1"
+    direction: DOWN
+
+# Verify first level tests
+- scrollUntilVisible:
+    element: "First Level"
+    direction: DOWN
+
+# Verify second level tests
+- scrollUntilVisible:
+    element: "Second Level"
+    direction: DOWN
+
+# Test selecting a specific test
+- scrollUntilVisible:
+    element: "USDF Training Level Test 1"
+    direction: UP
+- tapOn: "USDF Training Level Test 1"
+
+# Verify test viewer loads
+- assertVisible: "Movement"
+- assertVisible: "1"
+
+# Verify arena is displayed (check for playback controls)
+- assertVisible:
+    id: ".*play.*"

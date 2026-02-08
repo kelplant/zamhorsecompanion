@@ -1,0 +1,172 @@
+{
+  "id": "pony_ev80_1",
+  "name": "Pony Riders EV80 Test 1",
+  "level": "Pony EV80",
+  "organization": "Eventing SA",
+  "year": 2010,
+  "arenaSize": {"width": 20, "length": 40},
+  "maxPoints": 130,
+  "movements": [
+    {
+      "number": 1,
+      "letters": "A",
+      "directive": "Enter working trot",
+      "remarks": "Straightness on centerline",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 1.0, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 2,
+      "letters": "X",
+      "directive": "Halt, salute. Proceed working trot",
+      "remarks": "Immobility, balance in transitions",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.5, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "halt", "gait": "halt"},
+        {"x": 0.5, "y": 0.0, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 3,
+      "letters": "C",
+      "directive": "Track left",
+      "remarks": "Bend, balance in turn",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.0, "type": "move"},
+        {"x": 0.0, "y": 0.15, "type": "curve", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 4,
+      "letters": "E",
+      "directive": "Circle left 20m",
+      "remarks": "Shape, size of circle, bend",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.5, "type": "move"},
+        {"x": 0.5, "y": 0.25, "type": "curve", "gait": "workingTrot"},
+        {"x": 1.0, "y": 0.5, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.5, "y": 0.75, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.0, "y": 0.5, "type": "curve", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 5,
+      "letters": "H-X-F",
+      "directive": "Change rein",
+      "remarks": "Straightness on diagonal",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.15, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "workingTrot"},
+        {"x": 1.0, "y": 0.85, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 6,
+      "letters": "A",
+      "directive": "Circle right 20m",
+      "remarks": "Shape, size of circle, bend",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 1.0, "type": "move"},
+        {"x": 1.0, "y": 0.75, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.5, "y": 0.5, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.0, "y": 0.75, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.5, "y": 1.0, "type": "curve", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 7,
+      "letters": "K-X-M",
+      "directive": "Change rein, free walk",
+      "remarks": "Stretch, relaxation, ground cover",
+      "coefficient": 2,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.85, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "freeWalk"},
+        {"x": 1.0, "y": 0.15, "type": "line", "gait": "freeWalk"}
+      ]
+    },
+    {
+      "number": 8,
+      "letters": "M-C",
+      "directive": "Medium walk",
+      "remarks": "Regularity, relaxation",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.15, "type": "move"},
+        {"x": 0.5, "y": 0.0, "type": "line", "gait": "mediumWalk"}
+      ]
+    },
+    {
+      "number": 9,
+      "letters": "C",
+      "directive": "Working trot",
+      "remarks": "Balance in transition",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.0, "type": "move"},
+        {"x": 1.0, "y": 0.15, "type": "curve", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 10,
+      "letters": "A",
+      "directive": "Down centerline",
+      "remarks": "Straightness, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 1.0, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 11,
+      "letters": "X",
+      "directive": "Halt, salute",
+      "remarks": "Immobility, straightness",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.5, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "halt", "gait": "halt"}
+      ]
+    }
+  ],
+  "collectiveMarks": [
+    {
+      "name": "Gaits",
+      "description": "Freedom and regularity",
+      "coefficient": 1,
+      "maxPoints": 10
+    },
+    {
+      "name": "Impulsion",
+      "description": "Desire to move forward",
+      "coefficient": 1,
+      "maxPoints": 10
+    },
+    {
+      "name": "Rider",
+      "description": "Position, seat, and correct use of aids",
+      "coefficient": 1,
+      "maxPoints": 10
+    }
+  ]
+}

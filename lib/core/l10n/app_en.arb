@@ -1,0 +1,54 @@
+{
+  "@@locale": "en",
+  "appTitle": "Zambia Horse Companion",
+  "mainMenu": "Main Menu",
+  "tests": "Tests",
+  "dressage": "Dressage",
+  "eventing": "Eventing",
+  "settings": "Settings",
+  "language": "Language",
+  "selectLanguage": "Select Language",
+  "testList": "Test List",
+  "movement": "Movement",
+  "movementOf": "Movement {current} of {total}",
+  "@movementOf": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "points": "Points",
+  "maxPoints": "Max: {max}",
+  "@maxPoints": {
+    "placeholders": {
+      "max": {"type": "int"}
+    }
+  },
+  "directives": "Directives",
+  "remarks": "Remarks",
+  "previous": "Previous",
+  "next": "Next",
+  "play": "Play",
+  "pause": "Pause",
+  "reset": "Reset",
+  "trainingLevel": "Training Level",
+  "firstLevel": "First Level",
+  "secondLevel": "Second Level",
+  "thirdLevel": "Third Level",
+  "fourthLevel": "Fourth Level",
+  "test": "Test",
+  "enterWorkingTrot": "Enter working trot",
+  "halt": "Halt",
+  "salute": "Salute",
+  "proceed": "Proceed",
+  "workingTrot": "Working trot",
+  "workingCanter": "Working canter",
+  "freeWalk": "Free walk",
+  "mediumWalk": "Medium walk",
+  "arenaLetters": "Arena Letters",
+  "progress": "Progress",
+  "back": "Back",
+  "about": "About",
+  "version": "Version",
+  "zanefOfficial": "Official ZANEF App"
+}

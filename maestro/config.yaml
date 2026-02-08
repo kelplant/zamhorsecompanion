@@ -1,0 +1,22 @@
+# Maestro Configuration
+# Run all flows with: maestro test maestro/
+
+name: Zambia Horse Companion Tests
+
+flows:
+  - flow_navigation.yaml
+  - flow_dressage_tests.yaml
+  - flow_playback_controls.yaml
+  - flow_language_switch.yaml
+  - flow_complete_journey.yaml
+
+# Output settings
+output:
+  path: maestro/output
+  screenshots: true
+  video: true
+
+# Execution settings
+execution:
+  continueOnFailure: true
+  retryCount: 1

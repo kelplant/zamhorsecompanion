@@ -1,0 +1,283 @@
+{
+  "id": "be90_2016",
+  "name": "BE90 Dressage Test",
+  "level": "BE90",
+  "organization": "British Eventing",
+  "year": 2016,
+  "arenaSize": {
+    "width": 20,
+    "length": 40
+  },
+  "maxPoints": 220,
+  "movements": [
+    {
+      "number": 1,
+      "letters": "A",
+      "directive": "Enter at working trot",
+      "remarks": "Straightness, balance, quality of trot",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 1.0, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 2,
+      "letters": "X",
+      "directive": "Halt, salute. Proceed working trot",
+      "remarks": "Immobility, straightness, balance in transitions",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.5, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "halt", "gait": "halt"},
+        {"x": 0.5, "y": 0.0, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 3,
+      "letters": "C",
+      "directive": "Track right",
+      "remarks": "Bend, balance, accuracy",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.0, "type": "move"},
+        {"x": 1.0, "y": 0.15, "type": "curve", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 4,
+      "letters": "M-X-K",
+      "directive": "Change rein",
+      "remarks": "Straightness on diagonal, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.15, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "workingTrot"},
+        {"x": 0.0, "y": 0.85, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 5,
+      "letters": "A",
+      "directive": "Circle left 20m",
+      "remarks": "Shape, size of circle, bend, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 1.0, "type": "move"},
+        {"x": 0.25, "y": 0.75, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.5, "y": 0.5, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.75, "y": 0.75, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.5, "y": 1.0, "type": "curve", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 6,
+      "letters": "Between A & K",
+      "directive": "Working canter left lead",
+      "remarks": "Balance, quality of transition, quality of canter",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 1.0, "type": "move"},
+        {"x": 0.25, "y": 0.925, "type": "line", "gait": "workingCanter"}
+      ]
+    },
+    {
+      "number": 7,
+      "letters": "E",
+      "directive": "Circle left 20m",
+      "remarks": "Shape, size of circle, bend, balance, quality of canter",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.5, "type": "move"},
+        {"x": 0.25, "y": 0.75, "type": "curve", "gait": "workingCanter"},
+        {"x": 0.5, "y": 0.5, "type": "curve", "gait": "workingCanter"},
+        {"x": 0.25, "y": 0.25, "type": "curve", "gait": "workingCanter"},
+        {"x": 0.0, "y": 0.5, "type": "curve", "gait": "workingCanter"}
+      ]
+    },
+    {
+      "number": 8,
+      "letters": "Between E & H",
+      "directive": "Working trot",
+      "remarks": "Balance, quality of transition",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.5, "type": "move"},
+        {"x": 0.0, "y": 0.325, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 9,
+      "letters": "H-X-F",
+      "directive": "Change rein in free walk",
+      "remarks": "Stretch, relaxation, ground cover, straightness",
+      "coefficient": 2,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.15, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "freeWalk"},
+        {"x": 1.0, "y": 0.85, "type": "line", "gait": "freeWalk"}
+      ]
+    },
+    {
+      "number": 10,
+      "letters": "F",
+      "directive": "Medium walk",
+      "remarks": "Regularity, relaxation, activity",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.85, "type": "move"},
+        {"x": 0.5, "y": 1.0, "type": "line", "gait": "mediumWalk"}
+      ]
+    },
+    {
+      "number": 11,
+      "letters": "A",
+      "directive": "Working trot",
+      "remarks": "Balance, quality of transition",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 1.0, "type": "move"},
+        {"x": 1.0, "y": 0.85, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 12,
+      "letters": "B",
+      "directive": "Circle right 20m",
+      "remarks": "Shape, size of circle, bend, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.5, "type": "move"},
+        {"x": 0.75, "y": 0.25, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.5, "y": 0.5, "type": "curve", "gait": "workingTrot"},
+        {"x": 0.75, "y": 0.75, "type": "curve", "gait": "workingTrot"},
+        {"x": 1.0, "y": 0.5, "type": "curve", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 13,
+      "letters": "Between B & F",
+      "directive": "Working canter right lead",
+      "remarks": "Balance, quality of transition, quality of canter",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.5, "type": "move"},
+        {"x": 1.0, "y": 0.675, "type": "line", "gait": "workingCanter"}
+      ]
+    },
+    {
+      "number": 14,
+      "letters": "B",
+      "directive": "Circle right 20m",
+      "remarks": "Shape, size of circle, bend, balance, quality of canter",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.5, "type": "move"},
+        {"x": 0.75, "y": 0.25, "type": "curve", "gait": "workingCanter"},
+        {"x": 0.5, "y": 0.5, "type": "curve", "gait": "workingCanter"},
+        {"x": 0.75, "y": 0.75, "type": "curve", "gait": "workingCanter"},
+        {"x": 1.0, "y": 0.5, "type": "curve", "gait": "workingCanter"}
+      ]
+    },
+    {
+      "number": 15,
+      "letters": "Between B & M",
+      "directive": "Working trot",
+      "remarks": "Balance, quality of transition",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.5, "type": "move"},
+        {"x": 1.0, "y": 0.325, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 16,
+      "letters": "C",
+      "directive": "Medium walk",
+      "remarks": "Regularity, relaxation, activity",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.0, "type": "move"},
+        {"x": 0.0, "y": 0.15, "type": "line", "gait": "mediumWalk"}
+      ]
+    },
+    {
+      "number": 17,
+      "letters": "H",
+      "directive": "Working trot",
+      "remarks": "Balance, quality of transition",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.15, "type": "move"},
+        {"x": 0.5, "y": 1.0, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 18,
+      "letters": "A",
+      "directive": "Down centre line",
+      "remarks": "Straightness, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 1.0, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 19,
+      "letters": "X",
+      "directive": "Halt, salute",
+      "remarks": "Immobility, straightness, balance in transition",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.5, "type": "move"},
+        {"x": 0.5, "y": 0.5, "type": "halt", "gait": "halt"}
+      ]
+    }
+  ],
+  "collectiveMarks": [
+    {
+      "name": "Paces",
+      "description": "Freedom and regularity",
+      "coefficient": 1,
+      "maxPoints": 10
+    },
+    {
+      "name": "Impulsion",
+      "description": "Desire to move forward with suppleness of the back and steady tempo",
+      "coefficient": 1,
+      "maxPoints": 10
+    },
+    {
+      "name": "Submission",
+      "description": "Attention and confidence; harmony, lightness and ease of the movements; acceptance of the bridle",
+      "coefficient": 1,
+      "maxPoints": 10
+    },
+    {
+      "name": "Rider",
+      "description": "Position and seat; correctness and effect of the aids",
+      "coefficient": 1,
+      "maxPoints": 10
+    }
+  ]
+}

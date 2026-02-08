@@ -1,0 +1,150 @@
+{
+  "id": "usdf_training_1",
+  "name": "USDF Training Level Test 1",
+  "level": "Training",
+  "organization": "USDF",
+  "year": 2023,
+  "arenaSize": {
+    "width": 20,
+    "length": 40
+  },
+  "maxPoints": 150,
+  "movements": [
+    {
+      "number": 1,
+      "letters": "A-X",
+      "directive": "Enter working trot",
+      "remarks": "Straightness on centerline",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 1.0, "type": "move", "gait": "workingTrot"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 2,
+      "letters": "X",
+      "directive": "Halt, salute. Proceed working trot",
+      "remarks": "Immobility, balance in transitions",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.5, "type": "halt", "gait": "halt"},
+        {"x": 0.5, "y": 0.0, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 3,
+      "letters": "C",
+      "directive": "Track right",
+      "remarks": "Bend in corner",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.0, "type": "move", "gait": "workingTrot"},
+        {"x": 1.0, "y": 0.15, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 4,
+      "letters": "M-X-K",
+      "directive": "Change rein",
+      "remarks": "Straightness on diagonal",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.15, "type": "move", "gait": "workingTrot"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "workingTrot"},
+        {"x": 0.0, "y": 0.85, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 5,
+      "letters": "A",
+      "directive": "Circle left 20m",
+      "remarks": "Shape, size, bend",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.85, "type": "move", "gait": "workingTrot"},
+        {"x": 0.5, "y": 1.0, "type": "line", "gait": "workingTrot"},
+        {"x": 0.5, "y": 0.5, "type": "circle", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 6,
+      "letters": "K-X-M",
+      "directive": "Change rein, free walk",
+      "remarks": "Stretch, relaxation",
+      "coefficient": 2,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.85, "type": "move", "gait": "freeWalk"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "freeWalk"},
+        {"x": 1.0, "y": 0.15, "type": "line", "gait": "freeWalk"}
+      ]
+    },
+    {
+      "number": 7,
+      "letters": "M-B",
+      "directive": "Medium walk",
+      "remarks": "Regularity",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.15, "type": "move", "gait": "mediumWalk"},
+        {"x": 1.0, "y": 0.5, "type": "line", "gait": "mediumWalk"}
+      ]
+    },
+    {
+      "number": 8,
+      "letters": "B-E",
+      "directive": "Working trot",
+      "remarks": "Balance in transition",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 1.0, "y": 0.5, "type": "move", "gait": "workingTrot"},
+        {"x": 0.0, "y": 0.5, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 9,
+      "letters": "E",
+      "directive": "Circle left 20m",
+      "remarks": "Shape, bend, balance",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.5, "type": "move", "gait": "workingTrot"},
+        {"x": 1.0, "y": 0.5, "type": "circle", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 10,
+      "letters": "A",
+      "directive": "Down centerline",
+      "remarks": "Straightness",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.0, "y": 0.5, "type": "move", "gait": "workingTrot"},
+        {"x": 0.0, "y": 0.85, "type": "line", "gait": "workingTrot"},
+        {"x": 0.5, "y": 1.0, "type": "line", "gait": "workingTrot"},
+        {"x": 0.5, "y": 0.5, "type": "line", "gait": "workingTrot"}
+      ]
+    },
+    {
+      "number": 11,
+      "letters": "X",
+      "directive": "Halt, salute",
+      "remarks": "Immobility",
+      "coefficient": 1,
+      "maxPoints": 10,
+      "path": [
+        {"x": 0.5, "y": 0.5, "type": "halt", "gait": "halt"}
+      ]
+    }
+  ]
+}
